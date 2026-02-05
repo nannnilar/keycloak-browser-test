@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Silent SSO</title>
+  </head>
+  <body>
+    <script>
+      // Required for Keycloak silent SSO
+      window.parent.postMessage({ type: "keycloak-silent-check-sso", url: window.location.href }, window.origin);
+    </script>
+  </body>
+</html>
